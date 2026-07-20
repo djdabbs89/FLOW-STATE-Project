@@ -1,0 +1,6 @@
+{
+  "name": "FLOW STATE",
+  "description": "A puzzle logic connection game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
